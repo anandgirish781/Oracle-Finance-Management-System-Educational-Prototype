@@ -1,0 +1,6 @@
+{
+  "name": "Oracle Finance Management System — Educational Prototype",
+  "description": "Educational finance ERP prototype for ABC Technologies Pvt. Ltd. featuring Accounts Payable, Invoice Approval, Payments, Accounts Receivable, General Ledger, and Dynamic Financial Reports in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
